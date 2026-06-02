@@ -4,7 +4,7 @@ pydantic
 pydantic-settings
 httpx
 polyline
-google-genai
+openai
 pytest
 pytest-asyncio
 pytest-httpx

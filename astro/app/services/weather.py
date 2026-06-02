@@ -48,8 +48,8 @@ async def _fetch_weather(client: httpx.AsyncClient, cp: Any) -> float | None:
     now_hour_ts = _hour_floor_ts(int(time.time()))
     lead_seconds = hour_timestamp - now_hour_ts
 
-    # Within the next 10 days (and not in the past) -> Google Weather.
-    if 0 <= lead_seconds < GOOGLE_FORECAST_HORIZON_S and settings.GOOGLE_DIRECTIONS_API_KEY:
+    # Within the next 10 days (and not in the past) -> Google Weather (optional).
+    if 0 <= lead_seconds < GOOGLE_FORECAST_HORIZON_S and getattr(settings, "GOOGLE_WEATHER_API_KEY", ""):
         temp = await _fetch_google_weather(client, lat_2dp, lon_2dp, hour_timestamp, now_hour_ts)
         if temp is not None:
             return temp
@@ -75,7 +75,7 @@ async def _fetch_google_weather(
     try:
         for _ in range(GOOGLE_MAX_PAGES):
             params = {
-                "key": settings.GOOGLE_DIRECTIONS_API_KEY,
+                "key": settings.GOOGLE_WEATHER_API_KEY,
                 "location.latitude": lat_2dp,
                 "location.longitude": lon_2dp,
                 "hours": lead_hours,

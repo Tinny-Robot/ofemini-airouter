@@ -1,6 +1,14 @@
 # ASTRO - AI-Powered Smart Transport Timing & Route Optimization System
 
-ASTRO is an asynchronous REST API service built with FastAPI that optimizes agricultural transport routes. It evaluates both spatial and temporal factors (routes and departure times) to keep temperature-sensitive cargo safe. It integrates with Google Directions, Google Geocoding, Open-Meteo, and Google Gemini to provide a data-driven recommended route, departure window, and a human-readable explanation.
+ASTRO is an asynchronous REST API service built with FastAPI that optimizes agricultural transport routes. It evaluates both spatial and temporal factors (routes and departure times) to keep temperature-sensitive cargo safe.
+
+By default, ASTRO uses **free/open providers**:
+- Routing: **OSRM** (Open Source Routing Machine)
+- Reverse geocoding: **Nominatim** (OpenStreetMap)
+- Weather: **Open-Meteo**
+- Explanation: **OpenAI GPT** (configurable model)
+
+Google-based providers (Directions/Geocoding/Weather and Gemini) are still supported as optional, legacy alternatives via environment configuration.
 
 ## Project Structure
 
@@ -13,8 +21,9 @@ ASTRO is an asynchronous REST API service built with FastAPI that optimizes agri
 ## Prerequisites
 
 * Python 3.11+
-* Google Cloud Platform API Key (with Directions API and Geocoding API enabled)
-* Google Gemini API Key
+* For **free/open mode**: no paid routing/geocoding keys required
+* For **GPT explanations**: an OpenAI API key (`OPENAI_API_KEY`)
+* Optional (legacy): Google API keys and/or a Gemini API key
 
 ## Setup Instructions
 
@@ -39,7 +48,7 @@ ASTRO is an asynchronous REST API service built with FastAPI that optimizes agri
    ```bash
    cp .env.example .env
    ```
-   *Note: You can use the same Google API Key for both `GOOGLE_DIRECTIONS_API_KEY` and `GOOGLE_GEOCODING_API_KEY`.*
+   *Note: If you use Nominatim, set `NOMINATIM_USER_AGENT` to identify your app (required by their usage policy).*
 
 ## How to Run
 
