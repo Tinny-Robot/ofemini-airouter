@@ -1,0 +1,402 @@
+{
+  "job_id": "42662c87",
+  "status": "completed",
+  "created_at": 1780050654,
+  "completed_at": 1780050661,
+  "duration_seconds": 7,
+  "result": {
+    "recommended_departure_time": 1780426800,
+    "recommended_departure_local": "2026-06-02T20:00:00+01:00",
+    "recommended_route": {
+      "polyline": [
+        {
+          "lat": 8.92979,
+          "lon": 7.31925
+        },
+        {
+          "lat": 8.94639,
+          "lon": 7.32669
+        },
+        {
+          "lat": 8.98104,
+          "lon": 7.20136
+        },
+        {
+          "lat": 9.04493,
+          "lon": 7.19277
+        },
+        {
+          "lat": 9.15793,
+          "lon": 7.2189
+        },
+        {
+          "lat": 9.28061,
+          "lon": 7.21773
+        },
+        {
+          "lat": 9.41163,
+          "lon": 7.33142
+        },
+        {
+          "lat": 9.47756,
+          "lon": 7.37617
+        },
+        {
+          "lat": 9.59089,
+          "lon": 7.43608
+        },
+        {
+          "lat": 9.68737,
+          "lon": 7.45326
+        },
+        {
+          "lat": 9.78857,
+          "lon": 7.45142
+        },
+        {
+          "lat": 9.95906,
+          "lon": 7.41655
+        },
+        {
+          "lat": 10.06543,
+          "lon": 7.37838
+        },
+        {
+          "lat": 10.21813,
+          "lon": 7.34375
+        },
+        {
+          "lat": 10.32739,
+          "lon": 7.39065
+        },
+        {
+          "lat": 10.40009,
+          "lon": 7.44696
+        },
+        {
+          "lat": 10.43224,
+          "lon": 7.51603
+        },
+        {
+          "lat": 10.45686,
+          "lon": 7.60643
+        },
+        {
+          "lat": 10.47506,
+          "lon": 7.64424
+        },
+        {
+          "lat": 10.43802,
+          "lon": 7.66453
+        },
+        {
+          "lat": 10.40053,
+          "lon": 7.71425
+        },
+        {
+          "lat": 10.34238,
+          "lon": 7.71005
+        },
+        {
+          "lat": 10.28851,
+          "lon": 7.7584
+        },
+        {
+          "lat": 10.27721,
+          "lon": 7.81661
+        },
+        {
+          "lat": 10.23228,
+          "lon": 7.90873
+        },
+        {
+          "lat": 10.15758,
+          "lon": 7.90611
+        },
+        {
+          "lat": 10.0722,
+          "lon": 7.91067
+        },
+        {
+          "lat": 10.05841,
+          "lon": 7.98239
+        },
+        {
+          "lat": 9.98817,
+          "lon": 7.99495
+        },
+        {
+          "lat": 9.92563,
+          "lon": 7.96115
+        },
+        {
+          "lat": 9.86515,
+          "lon": 7.95416
+        },
+        {
+          "lat": 9.87033,
+          "lon": 8.00787
+        },
+        {
+          "lat": 9.8614,
+          "lon": 8.07041
+        },
+        {
+          "lat": 9.8381,
+          "lon": 8.11806
+        },
+        {
+          "lat": 9.80865,
+          "lon": 8.17821
+        },
+        {
+          "lat": 9.75992,
+          "lon": 8.23909
+        },
+        {
+          "lat": 9.78129,
+          "lon": 8.29868
+        },
+        {
+          "lat": 9.75755,
+          "lon": 8.35982
+        },
+        {
+          "lat": 9.72029,
+          "lon": 8.41057
+        },
+        {
+          "lat": 9.66899,
+          "lon": 8.51242
+        },
+        {
+          "lat": 9.65436,
+          "lon": 8.61602
+        },
+        {
+          "lat": 9.71091,
+          "lon": 8.65007
+        },
+        {
+          "lat": 9.70811,
+          "lon": 8.66965
+        },
+        {
+          "lat": 9.69114,
+          "lon": 8.73893
+        },
+        {
+          "lat": 9.73535,
+          "lon": 8.80488
+        },
+        {
+          "lat": 9.76905,
+          "lon": 8.8603
+        },
+        {
+          "lat": 9.82715,
+          "lon": 8.86661
+        },
+        {
+          "lat": 9.9082,
+          "lon": 8.89475
+        },
+        {
+          "lat": 9.95744,
+          "lon": 8.89253
+        },
+        {
+          "lat": 10.01963,
+          "lon": 8.93399
+        },
+        {
+          "lat": 10.06429,
+          "lon": 9.06634
+        },
+        {
+          "lat": 10.11983,
+          "lon": 9.25697
+        },
+        {
+          "lat": 10.21087,
+          "lon": 9.37997
+        },
+        {
+          "lat": 10.22734,
+          "lon": 9.50236
+        },
+        {
+          "lat": 10.23722,
+          "lon": 9.61418
+        },
+        {
+          "lat": 10.29121,
+          "lon": 9.73085
+        },
+        {
+          "lat": 10.3297,
+          "lon": 9.76379
+        },
+        {
+          "lat": 10.37495,
+          "lon": 9.72894
+        }
+      ],
+      "waypoint_names": [
+        "AMAC, Federal Capital Territory, Nigeria",
+        "Suleja, Niger, Nigeria",
+        "Kachia, Kaduna, Nigeria",
+        "Kachia, Kaduna, Nigeria",
+        "Chikun, Kaduna, Nigeria",
+        "Kasuwan Magani",
+        "Kauru, Kaduna, Nigeria",
+        "Kachia, Kaduna, Nigeria",
+        "Zangon Kataf, Kaduna, Nigeria",
+        "Fadan Kaje",
+        "Ganawuri",
+        "Bukuru",
+        "Rafin Jaki",
+        "Toro, Bauchi, Nigeria",
+        "Bauchi, Nigeria"
+      ],
+      "departure_time": 1780426800,
+      "estimated_travel_hours": 9.62,
+      "max_temp_exposure": 23.0,
+      "risk_level": "low",
+      "risk_score": 0.0,
+      "checkpoints": [
+        {
+          "lat": 8.92979,
+          "lon": 7.31925,
+          "estimated_arrival": 1780426800,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.15793,
+          "lon": 7.2189,
+          "estimated_arrival": 1780428894,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.59089,
+          "lon": 7.43608,
+          "estimated_arrival": 1780432110,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.06543,
+          "lon": 7.37838,
+          "estimated_arrival": 1780435221,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.43224,
+          "lon": 7.51603,
+          "estimated_arrival": 1780438049,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.40053,
+          "lon": 7.71425,
+          "estimated_arrival": 1780439569,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.23228,
+          "lon": 7.90873,
+          "estimated_arrival": 1780441424,
+          "temperature_c": 23.0,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.98817,
+          "lon": 7.99495,
+          "estimated_arrival": 1780443367,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.8381,
+          "lon": 8.11806,
+          "estimated_arrival": 1780445285,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.75755,
+          "lon": 8.35982,
+          "estimated_arrival": 1780447019,
+          "temperature_c": 21.2,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.71091,
+          "lon": 8.65007,
+          "estimated_arrival": 1780449222,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 9.76905,
+          "lon": 8.8603,
+          "estimated_arrival": 1780450711,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.01963,
+          "lon": 8.93399,
+          "estimated_arrival": 1780452426,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.22734,
+          "lon": 9.50236,
+          "estimated_arrival": 1780456310,
+          "temperature_c": 23.0,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        },
+        {
+          "lat": 10.37495,
+          "lon": 9.72894,
+          "estimated_arrival": 1780458515,
+          "temperature_c": null,
+          "exceeds_critical": false,
+          "risk_contribution": 0.0
+        }
+      ]
+    },
+    "departure_recommendation": {
+      "vs_requested_delta_hours": -12.0,
+      "rationale_summary": "Optimized departure based on critical temperature limits and minimized travel risk.",
+      "night_travel_involved": true,
+      "night_travel_hours": 8.3
+    },
+    "explanation": "5.0\u00b0C (keeping it at a maximum of 23.0\u00b0C",
+    "alternatives_considered": 14
+  },
+  "error": null,
+  "error_code": null,
+  "schema_version": "1.0"
+}

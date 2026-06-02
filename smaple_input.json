@@ -1,0 +1,12 @@
+{
+  "origin": {
+    "lat": 8.9296802,
+    "lon": 7.3192551
+  },
+  "destination": {
+    "lat": 5.6148,
+    "lon": -0.2059
+  },
+  "critical_temp": 25,
+  "departure_time": 1780470000
+}

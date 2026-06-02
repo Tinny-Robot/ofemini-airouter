@@ -1,0 +1,11 @@
+# Runtime-generated job persistence
+.__jobs/
+
+# Local secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/

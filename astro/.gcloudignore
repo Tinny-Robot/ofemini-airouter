@@ -1,0 +1,17 @@
+.git
+.gitignore
+
+# Local secrets - provided via Cloud Run env vars instead
+.env
+
+# Runtime-generated job persistence
+.__jobs/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Tests
+tests/
